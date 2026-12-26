@@ -14,6 +14,12 @@
 </p>
 
 ---
+<p align="center">
+  <a href="https://soniyashaik29.github.io/Mine-Portfolio/">
+    <strong>🌐 View My Live Portfolio</strong>
+  </a>
+</p>
+--
 
 ## 🌟 About This Portfolio
 
